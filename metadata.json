@@ -1,0 +1,6 @@
+{
+  "name": "FruitOps Copilot",
+  "description": "ระบบช่วยตอบแชท คำนวณค่าจัดส่ง เช็กเงื่อนไขโรงพยาบาล และสรุปออเดอร์สำหรับทีมแอดมิน Premium Fruit และ UncleBen",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
